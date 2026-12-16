@@ -1,118 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <mxfile host="Electron" agent="Antigravity C4 Generator" type="device" version="24.7.17">
-  <diagram id="c0-macro" name="0 · Visão Macro">
-    <mxGraphModel fold="1" pageWidth="1680" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="860" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="m_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;Visão Macro End-to-End — Compliance Task Manager (XP Offshore)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Fluxo completo: Entrada → Web → BFF → API → SQL / Blob / Service Bus → Workers → Sistemas Externos&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="20" width="1600" as="geometry" height="55" x="30" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#08427B;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b1" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;1 · Entrada&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Usuários &amp; Fontes]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="205" as="geometry" height="680" x="25" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_usr" value="&lt;b style='font-size:13px;'&gt;Usuários Work Hub&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[5 Perfis]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Compliance · Operations · Sales · Daily Bankers · Supervisor&lt;/span&gt;">
-          <mxGeometry y="185" width="175" as="geometry" height="150" x="40" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_src" value="&lt;b style='font-size:13px;'&gt;Fontes de Alertas&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Sistemas Origem]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;LexisNexis · Transacional · Wires · Compliance BR&lt;/span&gt;">
-          <mxGeometry y="430" width="175" as="geometry" height="150" x="40" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b2" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;2 · Web&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Frontend]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="205" as="geometry" height="680" x="250" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_spa" value="&lt;b style='font-size:13px;'&gt;Portal Web&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[React · TypeScript · Soma]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Casos, Pendências, Validação, Lotes CSV/XLSX, SLA e Auditoria&lt;/span&gt;">
-          <mxGeometry y="270" width="175" as="geometry" height="190" x="265" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b3" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;3 · BFF&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Borda de Segurança]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="205" as="geometry" height="680" x="475" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_bff" value="&lt;b style='font-size:13px;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET · Zero acesso ao banco]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Data Masking (SAR/COAF) · Trava 403 em Auditoria, Validação e Lotes&lt;/span&gt;">
-          <mxGeometry y="270" width="175" as="geometry" height="190" x="490" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#EFF6FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b4" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;4 · API Core&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Núcleo de Domínio]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="220" as="geometry" height="680" x="700" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="m_api" value="&lt;b style='font-size:13px;'&gt;Compliance.Api&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET · DDD + CQRS]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Deduplicação · 9 Estados · SLA · SoD · Commit ACID (Estado + Auditoria + Outbox)&lt;/span&gt;">
-          <mxGeometry y="260" width="190" as="geometry" height="210" x="715" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1A365D;fillColor=#F1F5F9;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b5" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;5 · Dados, Blob &amp; Bus&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Infraestrutura Azure]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="230" as="geometry" height="680" x="940" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[6 Schemas · 34 Tabelas]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Write ACID + Projeções CQRS [read].*&lt;/span&gt;">
-          <mxGeometry y="175" width="195" as="geometry" height="160" x="958" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Arquivos &amp; Evidências]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Planilhas CSV/XLSX e PDFs fora do banco&lt;/span&gt;">
-          <mxGeometry y="370" width="195" as="geometry" height="150" x="958" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_bus" value="&lt;b style='font-size:13px;'&gt;Azure Service Bus&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Mensageria Pub/Sub]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;domain-events · intake-events · auditoria crítica&lt;/span&gt;">
-          <mxGeometry y="555" width="195" as="geometry" height="160" x="958" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b6" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;6 · Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Processamento Assíncrono]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="215" as="geometry" height="680" x="1190" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_wrk" value="&lt;b style='font-size:13px;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET · 7 Serviços]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;OutboxRelay · IntakeWorker (CSV/XLSX) · CqrsProjection · XpFlowsSync · CriticalAudit · SLA · Enforcement&lt;/span&gt;">
-          <mxGeometry y="245" width="185" as="geometry" height="245" x="1205" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#6B7280;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b7" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;7 · Externos&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Ecossistema XP / US]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="100" width="225" as="geometry" height="680" x="1425" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD (Entra ID)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Login SSO &amp; Perfis]&lt;/span&gt;">
-          <mxGeometry y="165" width="190" as="geometry" height="85" x="1442" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_xpf" value="&lt;b style='font-size:13px;'&gt;XP Flows (ADR-07)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal leve + retorno status]&lt;/span&gt;">
-          <mxGeometry y="275" width="190" as="geometry" height="95" x="1442" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_cust" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Apex (API) · Pershing · IB]&lt;/span&gt;">
-          <mxGeometry y="395" width="190" as="geometry" height="95" x="1442" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_bi" value="&lt;b style='font-size:13px;'&gt;Databricks &amp; Power BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Fechamento mensal · 10 KPIs]&lt;/span&gt;">
-          <mxGeometry y="515" width="190" as="geometry" height="95" x="1442" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_dyn" value="&lt;b style='font-size:13px;'&gt;Dynatrace&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[APM · Traces · Alertas]&lt;/span&gt;">
-          <mxGeometry y="635" width="190" as="geometry" height="85" x="1442" />
-        </mxCell>
-        <mxCell id="m_e1" parent="1" source="m_usr" value="HTTPS" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_spa">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e2" parent="1" source="m_spa" value="/api/bff/*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_bff">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e3" parent="1" source="m_bff" value="HTTP + Perfil" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_api">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e4" parent="1" source="m_src" value="Alertas HTTP" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_api">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e5" parent="1" source="m_api" value="EF + Dapper" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_sql">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e6" parent="1" source="m_api" value="Upload Lotes" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_blob">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e7" parent="1" source="m_sql" value="Outbox / [read].*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_wrk">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e8" parent="1" source="m_blob" value="Download Lotes" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_wrk">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e9" parent="1" source="m_bus" value="Pub / Sub" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_wrk">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e10" parent="1" source="m_wrk" value="Despacho" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_xpf">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e11" parent="1" source="m_wrk" value="Ordens SoD" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_cust">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e12" parent="1" source="m_wrk" value="Dados BI" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="m_bi">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="m_e13" parent="1" source="m_wrk" value="Telemetria" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="m_dyn">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
   <diagram id="c1-context" name="C1 · System Context">
     <mxGraphModel fold="1" pageWidth="1400" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="860" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
       <root>
@@ -121,35 +8,35 @@
         <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c1_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 1 — System Context (Compliance Task Manager)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Visão macro de pessoas/perfis e sistemas externos no ecossistema XP Offshore (SEC · FINRA · FinCEN/BSA · LGPD)&lt;/span&gt;&lt;/div&gt;">
           <mxGeometry y="20" width="1340" as="geometry" height="55" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="p_comp" value="&lt;b style='font-size:13px;'&gt;Analista de Compliance&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance Offshore US]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Investiga casos, valida checklists, importa lotes e gerencia SAR/COAF.&lt;/span&gt;">
-          <mxGeometry y="100" width="280" as="geometry" height="120" x="140" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="p_comp" value="&lt;b style='font-size:13px;'&gt;Analista de Compliance&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Investiga, valida e encerra casos]&lt;/span&gt;">
+          <mxGeometry y="110" width="260" as="geometry" height="95" x="140" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="p_exec" value="&lt;b style='font-size:13px;'&gt;Executor Operacional&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Operations · Sales · Daily Bankers]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Trata pendências atribuídas e envia evidências para validação (SAR/COAF ocultos).&lt;/span&gt;">
-          <mxGeometry y="100" width="300" as="geometry" height="120" x="540" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="p_exec" value="&lt;b style='font-size:13px;'&gt;Executor Operacional&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Trata pendências atribuídas]&lt;/span&gt;">
+          <mxGeometry y="110" width="260" as="geometry" height="95" x="550" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="p_sup" value="&lt;b style='font-size:13px;'&gt;Supervisor / Auditor&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Liderança &amp; Auditoria]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Aprova medidas com SoD (Aprovador ≠ Solicitante) e acompanha SLAs e auditoria.&lt;/span&gt;">
-          <mxGeometry y="100" width="280" as="geometry" height="120" x="960" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="p_sup" value="&lt;b style='font-size:13px;'&gt;Supervisor / Auditor&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Aprova SoD e audita SLAs]&lt;/span&gt;">
+          <mxGeometry y="110" width="260" as="geometry" height="95" x="960" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_intake" value="&lt;b style='font-size:13px;'&gt;Fontes de Alertas&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[LexisNexis · Transacional · Wires · BR]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Enviam alertas de risco, PEP, mídia negativa e divergências BR-US.&lt;/span&gt;">
-          <mxGeometry y="340" width="270" as="geometry" height="140" x="60" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_intake" value="&lt;b style='font-size:13px;'&gt;Fontes de Alertas&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[LexisNexis · Transacional · Wires · BR]&lt;/span&gt;">
+          <mxGeometry y="350" width="260" as="geometry" height="100" x="60" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="sys_core" value="&lt;b style='font-size:13px;'&gt;Compliance Task Manager&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Plataforma XP Offshore · SEC / FINRA / FinCEN / LGPD]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Centraliza casos (deduplicação), 9 estados, SLA BR/US, sigilo SAR/COAF, SoD, lotes CSV/XLSX e auditoria imutável.&lt;/span&gt;">
-          <mxGeometry y="320" width="440" as="geometry" height="180" x="470" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="sys_core" value="&lt;b style='font-size:13px;'&gt;Compliance Task Manager&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Gestão de Casos, SLA, SoD e Auditoria]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;XP Offshore · SEC / FINRA / FinCEN / LGPD&lt;/span&gt;">
+          <mxGeometry y="325" width="400" as="geometry" height="140" x="480" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD (Entra ID)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Identidade Corporativa]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Login corporativo SSO, JWT e grupos de acesso.&lt;/span&gt;">
-          <mxGeometry y="310" width="260" as="geometry" height="100" x="1050" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD (Entra ID)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Login SSO e perfis]&lt;/span&gt;">
+          <mxGeometry y="315" width="240" as="geometry" height="80" x="1050" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_dyn" value="&lt;b style='font-size:13px;'&gt;Dynatrace&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Monitoramento]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;APM, traces distribuídos, logs e alertas operacionais.&lt;/span&gt;">
-          <mxGeometry y="430" width="260" as="geometry" height="90" x="1050" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_dyn" value="&lt;b style='font-size:13px;'&gt;Dynatrace&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Monitoramento e logs]&lt;/span&gt;">
+          <mxGeometry y="420" width="240" as="geometry" height="75" x="1050" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_xpf" value="&lt;b style='font-size:13px;'&gt;XP Flows (ADR-07)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal Leve de Ação]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Exibe contexto do caso ao analista e devolve o status. 100% da lógica fica no Task Manager.&lt;/span&gt;">
-          <mxGeometry y="620" width="310" as="geometry" height="130" x="140" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_xpf" value="&lt;b style='font-size:13px;'&gt;XP Flows (ADR-07)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal leve de ação e retorno]&lt;/span&gt;">
+          <mxGeometry y="600" width="280" as="geometry" height="95" x="160" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_cust" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Apex (API) · Pershing · IB]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Executam bloqueios, restrições e encerramentos aprovados com SoD.&lt;/span&gt;">
-          <mxGeometry y="620" width="310" as="geometry" height="130" x="540" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_cust" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Apex · Pershing · IB]&lt;/span&gt;">
+          <mxGeometry y="600" width="280" as="geometry" height="95" x="540" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_bi" value="&lt;b style='font-size:13px;'&gt;Databricks &amp; Power BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Analytics &amp; BI]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Camada Bronze e relatórios regulatórios (fechamento mensal · até 10 KPIs).&lt;/span&gt;">
-          <mxGeometry y="620" width="290" as="geometry" height="130" x="940" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="ext_bi" value="&lt;b style='font-size:13px;'&gt;Databricks &amp; Power BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Fechamento mensal e KPIs]&lt;/span&gt;">
+          <mxGeometry y="600" width="280" as="geometry" height="95" x="920" />
         </mxCell>
         <mxCell id="c1_e1" parent="1" source="p_comp" value="Gerencia casos, valida e importa lotes [HTTPS]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="sys_core">
           <mxGeometry as="geometry" relative="1" />
@@ -182,166 +69,175 @@
     </mxGraphModel>
   </diagram>
   <diagram id="c2-containers" name="C2 · Containers">
-    <mxGraphModel fold="1" pageWidth="1520" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="960" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
+    <mxGraphModel fold="1" pageWidth="1680" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="860" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c2_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 2 — Containers (Compliance Task Manager)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Unidades executáveis, persistência, storage, mensageria e fronteiras de segurança (ADR-01 a ADR-09)&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="20" width="1460" as="geometry" height="55" x="30" />
+        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c2_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 2 — Containers (Compliance Task Manager)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Fluxo ponta a ponta: Entrada → Web → BFF → API → SQL / Blob / Service Bus → Workers → Sistemas Externos&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="20" width="1600" as="geometry" height="55" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="c2_bnd" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance Task Manager&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[.NET · React · Azure]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="95" width="920" as="geometry" height="790" x="280" />
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#08427B;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b1" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Entrada&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Usuários &amp; Fontes]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="100" width="205" as="geometry" height="640" x="25" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_usr" value="&lt;b style='font-size:13px;'&gt;Usuários do Work Hub&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Perfis de Acesso]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Compliance, Operations, Sales, Daily Bankers e Supervisor.&lt;/span&gt;">
-          <mxGeometry y="150" width="210" as="geometry" height="110" x="20" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_usr" value="&lt;b style='font-size:13px;'&gt;Usuários Work Hub&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[4 perfis (Azure AD)]&lt;/span&gt;">
+          <mxGeometry y="200" width="175" as="geometry" height="110" x="40" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_ext_in" value="&lt;b style='font-size:13px;'&gt;Fontes de Alertas&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Origem Externa]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;LexisNexis, Transacional, Wires, Compliance BR.&lt;/span&gt;">
-          <mxGeometry y="430" width="210" as="geometry" height="110" x="20" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_src" value="&lt;b style='font-size:13px;'&gt;Fontes de Alertas&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Sistemas de origem]&lt;/span&gt;">
+          <mxGeometry y="430" width="175" as="geometry" height="110" x="40" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD (Entra ID)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Identidade]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Login SSO · JWT · Grupos de acesso.&lt;/span&gt;">
-          <mxGeometry y="140" width="220" as="geometry" height="90" x="1250" />
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_sys" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance Task Manager&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Fronteira do Sistema]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="85" width="1170" as="geometry" height="675" x="245" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_xpf" value="&lt;b style='font-size:13px;'&gt;XP Flows (ADR-07)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal Leve]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Exibe contexto ao analista e devolve status.&lt;/span&gt;">
-          <mxGeometry y="380" width="220" as="geometry" height="110" x="1250" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_spa" value="&lt;b style='font-size:13px;'&gt;Portal Web&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Microfrontend React · Soma]&lt;/span&gt;">
+          <mxGeometry y="295" width="175" as="geometry" height="125" x="265" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_cust" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Enforcement]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Apex (API) · Pershing · IB.&lt;/span&gt;">
-          <mxGeometry y="530" width="220" as="geometry" height="100" x="1250" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_bff" value="&lt;b style='font-size:13px;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Segurança, Masking e 403]&lt;/span&gt;">
+          <mxGeometry y="295" width="180" as="geometry" height="125" x="485" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_bi" value="&lt;b style='font-size:13px;'&gt;Databricks / Power BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Analytics]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Camada Bronze · Até 10 KPIs.&lt;/span&gt;">
-          <mxGeometry y="670" width="220" as="geometry" height="100" x="1250" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="m_api" value="&lt;b style='font-size:13px;'&gt;Compliance.Api&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Domínio, CQRS e Outbox]&lt;/span&gt;">
+          <mxGeometry y="285" width="195" as="geometry" height="145" x="710" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_spa" value="&lt;b style='font-size:13px;'&gt;Portal Web · Work Hub&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[React · TypeScript (:5173)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Casos, Meu Trabalho, Grupo, Validação, Lotes CSV/XLSX, SLA, Permissões e Auditoria.&lt;/span&gt;">
-          <mxGeometry y="155" width="370" as="geometry" height="115" x="320" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[6 Schemas · 34 Tabelas]&lt;/span&gt;">
+          <mxGeometry y="165" width="195" as="geometry" height="135" x="955" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_bff" value="&lt;b style='font-size:13px;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET Web API (:5000)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Borda de segurança: login, Data Masking (SAR/COAF) e trava 403. Sem acesso direto ao banco ou Blob.&lt;/span&gt;">
-          <mxGeometry y="155" width="380" as="geometry" height="115" x="770" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Lotes e evidências]&lt;/span&gt;">
+          <mxGeometry y="345" width="195" as="geometry" height="135" x="955" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_api" value="&lt;b style='font-size:13px;'&gt;Compliance.Api&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET DDD + CQRS (:5100)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Regras de domínio, deduplicação, 9 estados, escrita ACID (Estado+Auditoria+Outbox) e leitura Dapper.&lt;/span&gt;">
-          <mxGeometry y="375" width="370" as="geometry" height="130" x="320" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_bus" value="&lt;b style='font-size:13px;'&gt;Azure Service Bus&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Eventos e filas]&lt;/span&gt;">
+          <mxGeometry y="525" width="195" as="geometry" height="135" x="955" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_wrk" value="&lt;b style='font-size:13px;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET Worker (7 Serviços)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;OutboxRelay, IntakeWorker (CSV/XLSX + alertas), Projeções CQRS, XP Flows, Auditoria Crítica, SLA e Enforcement.&lt;/span&gt;">
-          <mxGeometry y="375" width="380" as="geometry" height="130" x="770" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_wrk" value="&lt;b style='font-size:13px;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[7 serviços assíncronos]&lt;/span&gt;">
+          <mxGeometry y="295" width="190" as="geometry" height="135" x="1205" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[6 Schemas · 34 Tabelas (:1433)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Escrita: cases, risk, enforcement, audit, outbox | Leitura CQRS: [read].CaseQueueProjections e Case360.&lt;/span&gt;">
-          <mxGeometry y="650" width="280" as="geometry" height="185" x="315" />
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#6B7280;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="m_b7" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Sistemas Externos&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Ecossistema XP / US]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="100" width="220" as="geometry" height="640" x="1435" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Azurite em Dev (:10000)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Planilhas de lote (intake-batches) e evidências/PDFs fora do banco.&lt;/span&gt;">
-          <mxGeometry y="660" width="230" as="geometry" height="165" x="635" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Login SSO]&lt;/span&gt;">
+          <mxGeometry y="165" width="190" as="geometry" height="75" x="1450" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c2_sb" value="&lt;b style='font-size:13px;'&gt;Azure Service Bus&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Emulator em Dev (:5672)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Tópicos: domain-events, intake-events | Fila: critical-access-audit (+ DLQ).&lt;/span&gt;">
-          <mxGeometry y="660" width="250" as="geometry" height="165" x="905" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_xpf" value="&lt;b style='font-size:13px;'&gt;XP Flows&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal leve (ADR-07)]&lt;/span&gt;">
+          <mxGeometry y="265" width="190" as="geometry" height="75" x="1450" />
         </mxCell>
-        <mxCell id="c2_e1" parent="1" source="c2_usr" value="Usa [HTTPS]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_spa">
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_cust" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Apex · Pershing · IB]&lt;/span&gt;">
+          <mxGeometry y="365" width="190" as="geometry" height="75" x="1450" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_bi" value="&lt;b style='font-size:13px;'&gt;Databricks &amp; BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[KPIs mensais]&lt;/span&gt;">
+          <mxGeometry y="465" width="190" as="geometry" height="75" x="1450" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="m_dyn" value="&lt;b style='font-size:13px;'&gt;Dynatrace&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[APM e logs]&lt;/span&gt;">
+          <mxGeometry y="565" width="190" as="geometry" height="75" x="1450" />
+        </mxCell>
+        <mxCell id="m_e1" parent="1" source="m_usr" value="HTTPS" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_spa">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e2" parent="1" source="c2_spa" value="/api/bff/* [JSON / Multipart]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_bff">
+        <mxCell id="m_e2" parent="1" source="m_spa" value="/api/bff/*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_bff">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e3" parent="1" source="c2_spa" value="SSO [OIDC]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="c2_aad">
+        <mxCell id="m_e3" parent="1" source="m_bff" value="HTTP + Perfil" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_api">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e4" parent="1" source="c2_bff" value="Typed HttpClient + X-Actor-*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_api">
+        <mxCell id="m_e4" parent="1" source="m_src" value="Alertas HTTP" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_api">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e5" parent="1" source="c2_ext_in" value="POST /internal/intake/alerts" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_api">
+        <mxCell id="m_e5" parent="1" source="m_api" value="EF + Dapper" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_sql">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e6" parent="1" source="c2_api" value="EF Core (Write ACID) &amp; Dapper (Read)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_sql">
+        <mxCell id="m_e6" parent="1" source="m_api" value="Upload Lotes" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_blob">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e7" parent="1" source="c2_api" value="Upload lotes CSV/XLSX" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_blob">
+        <mxCell id="m_e7" parent="1" source="m_wrk" value="Lê Outbox / [read].*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_sql">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e8" parent="1" source="c2_wrk" value="Outbox Poll · MERGE [read].* · Batch" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_sql">
+        <mxCell id="m_e8" parent="1" source="m_wrk" value="Download Lotes" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_blob">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e9" parent="1" source="c2_wrk" value="Download CSV/XLSX" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_blob">
+        <mxCell id="m_e9" parent="1" source="m_wrk" value="Pub / Sub" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_bus">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e10" parent="1" source="c2_wrk" value="Pub/Sub [AMQP]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_sb">
+        <mxCell id="m_e10" parent="1" source="m_wrk" value="Despacho" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_xpf">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e11" parent="1" source="c2_wrk" value="Despacho leve [HTTPS]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_xpf">
+        <mxCell id="m_e11" parent="1" source="m_wrk" value="Ordens SoD" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="m_cust">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e12" parent="1" source="c2_wrk" value="Ordens SoD [HTTPS]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c2_cust">
+        <mxCell id="m_e12" parent="1" source="m_wrk" value="Dados BI" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="m_bi">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c2_e13" parent="1" source="c2_wrk" value="Raw Data" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="c2_bi">
+        <mxCell id="m_e13" parent="1" source="m_wrk" value="Telemetria" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="m_dyn">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="c3-api-bff" name="C3 · Components (API &amp; BFF)">
-    <mxGraphModel fold="1" pageWidth="1540" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="960" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
+    <mxGraphModel fold="1" pageWidth="1540" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="900" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c3_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 3 — Components (Compliance.Bff &amp; Compliance.Api)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Zoom nos componentes internos do BFF (borda de segurança) e da API (.NET Classic DDD + CQRS + GoF Strategy)&lt;/span&gt;&lt;/div&gt;">
+        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c3_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 3 — Components (Compliance.Bff &amp; Compliance.Api)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Módulos internos da borda de segurança (BFF) e do núcleo transacional (DDD + CQRS + GoF Strategy)&lt;/span&gt;&lt;/div&gt;">
           <mxGeometry y="20" width="1480" as="geometry" height="55" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="b_bff" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Container · Porta 5000 · Zero acesso a DB/Blob]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="95" width="360" as="geometry" height="790" x="30" />
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="b_bff" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Zero acesso ao banco ou Blob]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="95" width="340" as="geometry" height="740" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c1" value="&lt;b style='font-size:13px;'&gt;5 BFF Controllers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[ASP.NET Core Controllers]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;CasesBff · WorkHubBff · IntakeBff · CatalogBff · AuditBff&lt;/span&gt;">
-          <mxGeometry y="170" width="310" as="geometry" height="100" x="55" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c1" value="&lt;b style='font-size:13px;'&gt;Controllers BFF (5)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Rotas /api/bff/*]&lt;/span&gt;">
+          <mxGeometry y="170" width="290" as="geometry" height="90" x="55" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c2" value="&lt;b style='font-size:13px;'&gt;UserContextResolver&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Security Component]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Resolve perfil/grupo (X-Mock-Role em Dev · JWT Azure AD em Prod) e trava 403.&lt;/span&gt;">
-          <mxGeometry y="310" width="310" as="geometry" height="105" x="55" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c2" value="&lt;b style='font-size:13px;'&gt;UserContextResolver&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Perfil e trava 403]&lt;/span&gt;">
+          <mxGeometry y="305" width="290" as="geometry" height="90" x="55" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c3" value="&lt;b style='font-size:13px;'&gt;CaseDataMaskingService&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Security Component]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Mascara HasSar e HasCoafSecrecy para perfis não-Compliance.&lt;/span&gt;">
-          <mxGeometry y="455" width="310" as="geometry" height="105" x="55" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c3" value="&lt;b style='font-size:13px;'&gt;CaseDataMaskingService&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Masking SAR/COAF na resposta]&lt;/span&gt;">
+          <mxGeometry y="440" width="290" as="geometry" height="90" x="55" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c4" value="&lt;b style='font-size:13px;'&gt;ComplianceApiClient&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Typed HttpClient]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Encaminha JSON e Multipart com headers X-Actor-* (URI escaped).&lt;/span&gt;">
-          <mxGeometry y="600" width="310" as="geometry" height="115" x="55" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="bff_c4" value="&lt;b style='font-size:13px;'&gt;ComplianceApiClient&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Cliente HTTP (JSON e Multipart)]&lt;/span&gt;">
+          <mxGeometry y="575" width="290" as="geometry" height="90" x="55" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="b_api" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance.Api (+ Application, Domain &amp; Infrastructure)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Container · Porta 5100 · Classic DDD + CQRS]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="95" width="790" as="geometry" height="790" x="430" />
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="b_api" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance.Api&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Classic DDD + CQRS]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="95" width="790" as="geometry" height="740" x="415" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_ctrl" value="&lt;b style='font-size:13px;'&gt;5 API Controllers + Middleware&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance.Api]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Cases · PendingItems · Intake · Catalog · Audit | DomainExceptionMiddleware · HttpActorResolver&lt;/span&gt;">
-          <mxGeometry y="165" width="340" as="geometry" height="110" x="460" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_ctrl" value="&lt;b style='font-size:13px;'&gt;Controllers REST (5) + Middleware&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Cases · Pending · Intake · Catalog · Audit]&lt;/span&gt;">
+          <mxGeometry y="165" width="340" as="geometry" height="95" x="445" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_disp" value="&lt;b style='font-size:13px;'&gt;ServiceProviderDispatcher&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance.Application · IDispatcher]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Despacha ICommand e IQuery sem acoplar Controllers aos Handlers.&lt;/span&gt;">
-          <mxGeometry y="165" width="350" as="geometry" height="110" x="840" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_disp" value="&lt;b style='font-size:13px;'&gt;ServiceProviderDispatcher&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Roteamento CQRS (IDispatcher)]&lt;/span&gt;">
+          <mxGeometry y="165" width="340" as="geometry" height="95" x="835" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_cmds" value="&lt;b style='font-size:13px;'&gt;Command Handlers (9)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance.Application]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;CaseCommandHandlers (Dedup/Close/XPFlows) · PendingItemCommandHandlers · IntakeCommandHandlers (Batch/Alert)&lt;/span&gt;">
-          <mxGeometry y="320" width="340" as="geometry" height="120" x="460" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_cmds" value="&lt;b style='font-size:13px;'&gt;Command Handlers (9)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Casos · Pendências · Intake]&lt;/span&gt;">
+          <mxGeometry y="305" width="340" as="geometry" height="95" x="445" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_str" value="&lt;b style='font-size:13px;'&gt;IPendingActionStrategy (6)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[GoF Strategy · SOLID OCP]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Accept · SubmitValidation · Validate · Return · WaitThirdParty · Resume (zero switch)&lt;/span&gt;">
-          <mxGeometry y="320" width="350" as="geometry" height="120" x="840" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_str" value="&lt;b style='font-size:13px;'&gt;IPendingActionStrategy (6)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[GoF Strategy · 9 estados (sem switch)]&lt;/span&gt;">
+          <mxGeometry y="305" width="340" as="geometry" height="95" x="835" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_qry" value="&lt;b style='font-size:13px;'&gt;Query Handlers (8)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance.Application]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Queue · Detail (+CriticalDataAccessed) · Work · Validation · SLA · Permissions · Audit · BatchImports&lt;/span&gt;">
-          <mxGeometry y="480" width="340" as="geometry" height="110" x="460" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_qry" value="&lt;b style='font-size:13px;'&gt;Query Handlers (8)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Fila · Detalhe · Trabalho · SLA · Auditoria]&lt;/span&gt;">
+          <mxGeometry y="445" width="340" as="geometry" height="95" x="445" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="api_dom" value="&lt;b style='font-size:13px;'&gt;Compliance.Domain (100% Puro)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[34 Entidades · Aggregates · VOs · Enums]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;CaseMaster · Occurrence · DeduplicationKey · PendingItem · BatchImport · EnforcementOrder (SoD)&lt;/span&gt;">
-          <mxGeometry y="480" width="350" as="geometry" height="110" x="840" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="api_dom" value="&lt;b style='font-size:13px;'&gt;Compliance.Domain (Puro)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[34 entidades · Regras e invariantes]&lt;/span&gt;">
+          <mxGeometry y="445" width="340" as="geometry" height="95" x="835" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_uow" value="&lt;b style='font-size:13px;'&gt;UnitOfWork + EF Repositories&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance.Infrastructure (Write)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;ComplianceDbContext (34 DbSets) · Commit ACID único: Estado + AuditLogs + OutboxMessages&lt;/span&gt;">
-          <mxGeometry y="635" width="340" as="geometry" height="120" x="460" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_uow" value="&lt;b style='font-size:13px;'&gt;UnitOfWork + EF Core&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Escrita ACID + Auditoria + Outbox]&lt;/span&gt;">
+          <mxGeometry y="590" width="340" as="geometry" height="100" x="445" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_read" value="&lt;b style='font-size:13px;'&gt;Dapper Read Stores + Blob + Parser&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Compliance.Infrastructure (Read/IO)]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;DapperCaseReadStore ([read].* Nível 2) · DapperAuditReadStore · AzureBlobStorageService · SpreadsheetBatchFileParser&lt;/span&gt;">
-          <mxGeometry y="635" width="350" as="geometry" height="120" x="840" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="api_read" value="&lt;b style='font-size:13px;'&gt;Dapper + Blob + Parser&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Leitura [read].* · CSV e XLSX]&lt;/span&gt;">
+          <mxGeometry y="590" width="340" as="geometry" height="100" x="835" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c3_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[6 Schemas · 34 Tabelas]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Write: cases/risk/enforcement/audit/outbox | Read: [read].*&lt;/span&gt;">
-          <mxGeometry y="500" width="220" as="geometry" height="155" x="1270" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c3_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[6 Schemas · 34 Tabelas]&lt;/span&gt;">
+          <mxGeometry y="460" width="220" as="geometry" height="135" x="1265" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c3_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Azurite Dev]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Container intake-batches (.csv / .xlsx)&lt;/span&gt;">
-          <mxGeometry y="700" width="220" as="geometry" height="140" x="1270" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="c3_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Lotes e evidências]&lt;/span&gt;">
+          <mxGeometry y="650" width="220" as="geometry" height="135" x="1265" />
         </mxCell>
-        <mxCell id="c3_e1" parent="1" source="bff_c1" value="Resolve usuário" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="bff_c2">
+        <mxCell id="c3_e1" parent="1" source="bff_c1" value="Perfil / 403" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="bff_c2">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e2" parent="1" source="bff_c1" value="Masking SAR/COAF" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="bff_c3">
+        <mxCell id="c3_e2" parent="1" source="bff_c1" value="Masking resposta" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="bff_c3">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e3" parent="1" source="bff_c1" value="Chama API" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="bff_c4">
+        <mxCell id="c3_e3" parent="1" source="bff_c1" value="Encaminha" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="bff_c4">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e4" parent="1" source="bff_c4" value="HTTP REST / Multipart" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_ctrl">
+        <mxCell id="c3_e4" parent="1" source="bff_c4" value="HTTP" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_ctrl">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e5" parent="1" source="api_ctrl" value="SendAsync / QueryAsync" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_disp">
+        <mxCell id="c3_e5" parent="1" source="api_ctrl" value="Despacha" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_disp">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="c3_e6" parent="1" source="api_disp" value="Commands" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_cmds">
@@ -353,90 +249,90 @@
         <mxCell id="c3_e8" parent="1" source="api_cmds" value="Resolve ação" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_str">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e9" parent="1" source="api_cmds" value="Regras de negócio" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_dom">
+        <mxCell id="c3_e9" parent="1" source="api_cmds" value="Domínio" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_dom">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e10" parent="1" source="api_str" value="Transições 9 estados" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_dom">
+        <mxCell id="c3_e10" parent="1" source="api_str" value="Estados" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_dom">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e11" parent="1" source="api_cmds" value="Persiste ACID" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_uow">
+        <mxCell id="c3_e11" parent="1" source="api_cmds" value="ACID" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_uow">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e12" parent="1" source="api_qry" value="Consulta Dapper" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_read">
+        <mxCell id="c3_e12" parent="1" source="api_qry" value="Dapper" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="api_read">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e13" parent="1" source="api_uow" value="EF Core Write" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c3_sql">
+        <mxCell id="c3_e13" parent="1" source="api_uow" value="Escrita" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c3_sql">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e14" parent="1" source="api_read" value="Dapper Read" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c3_sql">
+        <mxCell id="c3_e14" parent="1" source="api_read" value="Leitura" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c3_sql">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="c3_e15" parent="1" source="api_read" value="Blob Upload/Download" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c3_blob">
+        <mxCell id="c3_e15" parent="1" source="api_read" value="Arquivos" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="c3_blob">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="c3-workers" name="C3 · Components (Workers &amp; Bus)">
-    <mxGraphModel fold="1" pageWidth="1520" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="920" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
+    <mxGraphModel fold="1" pageWidth="1520" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="860" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c4_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 3 — Components (Compliance.Workers &amp; Topologia Service Bus)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Os 7 BackgroundServices assíncronos: Outbox Relay, Intake (CSV/XLSX + alertas), Projeções CQRS Nível 2 e integrações&lt;/span&gt;&lt;/div&gt;">
+        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="c4_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Nível 3 — Components (Compliance.Workers &amp; Service Bus)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Os 7 serviços assíncronos desacoplados via Azure Service Bus&lt;/span&gt;&lt;/div&gt;">
           <mxGeometry y="20" width="1460" as="geometry" height="55" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Write &amp; Read Models]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;outbox.OutboxMessages · cases.BatchImports · cases.Cases · [read].CaseQueueProjections · [read].Case360Projections&lt;/span&gt;">
-          <mxGeometry y="160" width="250" as="geometry" height="180" x="30" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_sql" value="&lt;b style='font-size:13px;'&gt;SQL Server&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Write + Read [read].*]&lt;/span&gt;">
+          <mxGeometry y="165" width="230" as="geometry" height="140" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Azurite Dev]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Container intake-batches (.csv / .xlsx)&lt;/span&gt;">
-          <mxGeometry y="390" width="250" as="geometry" height="140" x="30" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_blob" value="&lt;b style='font-size:13px;'&gt;Azure Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Lotes CSV / XLSX]&lt;/span&gt;">
+          <mxGeometry y="365" width="230" as="geometry" height="135" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_sb" value="&lt;b style='font-size:13px;'&gt;Azure Service Bus&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Emulator / Premium]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Topics: domain-events, intake-events | Queue: critical-access-audit (+ DLQ)&lt;/span&gt;">
-          <mxGeometry y="580" width="250" as="geometry" height="170" x="30" />
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_sb" value="&lt;b style='font-size:13px;'&gt;Azure Service Bus&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Tópicos, fila e DLQ]&lt;/span&gt;">
+          <mxGeometry y="560" width="230" as="geometry" height="145" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="b_wrk" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Container · .NET Worker Service · 7 Hosted Services]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="95" width="810" as="geometry" height="760" x="350" />
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="b_wrk" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[7 Serviços Assíncronos]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="95" width="810" as="geometry" height="690" x="335" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_outbox" value="&lt;b style='font-size:13px;'&gt;OutboxRelayWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Ativo · Polling 1s]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Lê outbox.OutboxMessages (ProcessedOnUtc IS NULL) e publica no tópico/fila de destino no Service Bus.&lt;/span&gt;">
-          <mxGeometry y="165" width="350" as="geometry" height="110" x="385" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_outbox" value="&lt;b style='font-size:13px;'&gt;OutboxRelayWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Publica Outbox no Bus]&lt;/span&gt;">
+          <mxGeometry y="165" width="345" as="geometry" height="95" x="370" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_intake" value="&lt;b style='font-size:13px;'&gt;IntakeWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Ativo · intake-events / intake-worker]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Consome BatchImportRequested (baixa CSV/XLSX do Blob, faz parse e executa CreateCaseCommand) e alertas individuais.&lt;/span&gt;">
-          <mxGeometry y="165" width="355" as="geometry" height="110" x="775" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_intake" value="&lt;b style='font-size:13px;'&gt;IntakeWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Lotes CSV/XLSX e alertas]&lt;/span&gt;">
+          <mxGeometry y="165" width="345" as="geometry" height="95" x="760" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_proj" value="&lt;b style='font-size:13px;'&gt;CqrsProjectionWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Ativo · domain-events / cqrs-projection-worker]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Rebuild MERGE no startup + atualização em tempo real de [read].CaseQueueProjections e [read].Case360Projections.&lt;/span&gt;">
-          <mxGeometry y="320" width="350" as="geometry" height="115" x="385" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_proj" value="&lt;b style='font-size:13px;'&gt;CqrsProjectionWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Atualiza projeções [read].*]&lt;/span&gt;">
+          <mxGeometry y="305" width="345" as="geometry" height="95" x="370" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_xpf" value="&lt;b style='font-size:13px;'&gt;XpFlowsSyncWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Ativo · domain-events / xpflows-worker]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Consome eventos XpFlowsTaskDispatched e sincroniza canal leve do XP Flows (ADR-07).&lt;/span&gt;">
-          <mxGeometry y="320" width="355" as="geometry" height="115" x="775" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_xpf" value="&lt;b style='font-size:13px;'&gt;XpFlowsSyncWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal leve XP Flows (ADR-07)]&lt;/span&gt;">
+          <mxGeometry y="305" width="345" as="geometry" height="95" x="760" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_audit" value="&lt;b style='font-size:13px;'&gt;CriticalAuditWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Ativo · queue critical-access-audit]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Processa eventos CriticalDataAccessed de leituras sensíveis (SAR / COAF).&lt;/span&gt;">
-          <mxGeometry y="480" width="350" as="geometry" height="105" x="385" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_audit" value="&lt;b style='font-size:13px;'&gt;CriticalAuditWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Audita acessos SAR/COAF]&lt;/span&gt;">
+          <mxGeometry y="445" width="345" as="geometry" height="95" x="370" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;dashed=1;fillColor=#DCEEFF;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_sla" value="&lt;b style='font-size:13px;'&gt;SlaEngineWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Stub Fase 2]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Recalcula prazos em dias úteis BR/US, alertas de vencimento e suspensões por terceiros (#G).&lt;/span&gt;">
-          <mxGeometry y="480" width="355" as="geometry" height="105" x="775" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;dashed=1;fillColor=#DCEEFF;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_sla" value="&lt;b style='font-size:13px;'&gt;SlaEngineWorker (F2)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Recalcula prazos BR/US]&lt;/span&gt;">
+          <mxGeometry y="445" width="345" as="geometry" height="95" x="760" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;dashed=1;fillColor=#DCEEFF;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_enf" value="&lt;b style='font-size:13px;'&gt;EnforcementWorker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Stub Fase 2]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Executa ordens aprovadas com SoD nos custodiantes (Apex API / Pershing / IB).&lt;/span&gt;">
-          <mxGeometry y="635" width="355" as="geometry" height="105" x="580" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;dashed=1;fillColor=#DCEEFF;strokeColor=#3C7FC0;fontColor=#0B2545;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="wk_enf" value="&lt;b style='font-size:13px;'&gt;EnforcementWorker (F2)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Ordens aprovadas com SoD]&lt;/span&gt;">
+          <mxGeometry y="595" width="345" as="geometry" height="95" x="565" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_xpf_ext" value="&lt;b style='font-size:13px;'&gt;XP Flows (ADR-07)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[External System]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Canal leve de ação do analista.&lt;/span&gt;">
-          <mxGeometry y="325" width="240" as="geometry" height="105" x="1220" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_xpf_ext" value="&lt;b style='font-size:13px;'&gt;XP Flows&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Canal leve (ADR-07)]&lt;/span&gt;">
+          <mxGeometry y="310" width="230" as="geometry" height="90" x="1215" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_cust_ext" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[External Systems]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Apex (API) · Pershing · IB.&lt;/span&gt;">
-          <mxGeometry y="635" width="240" as="geometry" height="105" x="1220" />
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="w_cust_ext" value="&lt;b style='font-size:13px;'&gt;Custodiantes US&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Apex · Pershing · IB]&lt;/span&gt;">
+          <mxGeometry y="595" width="230" as="geometry" height="90" x="1215" />
         </mxCell>
-        <mxCell id="w_e1" parent="1" source="w_sql" value="Polling Outbox" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="wk_outbox">
+        <mxCell id="w_e1" parent="1" source="wk_outbox" value="Lê Outbox (1s)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_sql">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="w_e2" parent="1" source="wk_outbox" value="SendMessageAsync" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_sb">
+        <mxCell id="w_e2" parent="1" source="wk_outbox" value="Publica" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_sb">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="w_e3" parent="1" source="w_sb" value="intake-events" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="wk_intake">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="w_e4" parent="1" source="wk_intake" value="Download CSV/XLSX" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_blob">
+        <mxCell id="w_e4" parent="1" source="wk_intake" value="Download" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_blob">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="w_e5" parent="1" source="wk_intake" value="CreateCase + BatchImports" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_sql">
+        <mxCell id="w_e5" parent="1" source="wk_intake" value="Casos / Lotes" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_sql">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="w_e6" parent="1" source="w_sb" value="domain-events" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="wk_proj">
@@ -448,7 +344,7 @@
         <mxCell id="w_e8" parent="1" source="w_sb" value="domain-events" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="wk_xpf">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="w_e9" parent="1" source="wk_xpf" value="Despacho leve [HTTPS]" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_xpf_ext">
+        <mxCell id="w_e9" parent="1" source="wk_xpf" value="Despacho" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="w_xpf_ext">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="w_e10" parent="1" source="w_sb" value="critical-access-audit" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="wk_audit">
@@ -460,12 +356,104 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="c4-data-34" name="Dados · 34 Tabelas (6 Schemas)">
+  <diagram id="c4-deployment" name="Deployment (Azure · XP)">
+    <mxGraphModel fold="1" pageWidth="1520" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="880" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="d_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Deployment View — Produção Azure / XP Offshore&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Topologia em nuvem privada (Private Endpoints, Managed Identity, Key Vault, Dynatrace e BI)&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="20" width="1460" as="geometry" height="55" x="30" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_usr" value="&lt;b style='font-size:13px;'&gt;Usuários&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Browser · VPN / SSO]&lt;/span&gt;">
+          <mxGeometry y="185" width="190" as="geometry" height="95" x="30" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#0B4884;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_az" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Microsoft Azure (XP Offshore)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[VNet Privada]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="95" width="1200" as="geometry" height="730" x="270" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_edge" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Borda &amp; Identidade&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Edge]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="155" width="310" as="geometry" height="290" x="300" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#EFF6FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_aks" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;AKS / App Service&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Compute · VNet]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="155" width="360" as="geometry" height="400" x="655" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1A365D;fillColor=#F1F5F9;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_paas" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;PaaS (Private Link)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Dados &amp; Mensageria]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="155" width="380" as="geometry" height="480" x="1060" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#6B7280;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_obs" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Observabilidade &amp; BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Monitoring &amp; Analytics]&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry y="480" width="310" as="geometry" height="300" x="300" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_swa" value="&lt;b style='font-size:13px;'&gt;Front Door / SWA&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Microfrontend Product Setup]&lt;/span&gt;">
+          <mxGeometry y="215" width="260" as="geometry" height="85" x="325" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD + Key Vault&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[SSO e segredos]&lt;/span&gt;">
+          <mxGeometry y="325" width="260" as="geometry" height="85" x="325" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_bff" value="&lt;b style='font-size:13px;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Masking e 403 · Auto-scale]&lt;/span&gt;">
+          <mxGeometry y="215" width="300" as="geometry" height="85" x="685" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_api" value="&lt;b style='font-size:13px;'&gt;Compliance.Api&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Domínio e CQRS · Auto-scale]&lt;/span&gt;">
+          <mxGeometry y="325" width="300" as="geometry" height="85" x="685" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_wrk" value="&lt;b style='font-size:13px;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[7 serviços assíncronos]&lt;/span&gt;">
+          <mxGeometry y="435" width="300" as="geometry" height="85" x="685" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_sql" value="&lt;b style='font-size:13px;'&gt;Azure SQL&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[34 Tabelas · Private Link]&lt;/span&gt;">
+          <mxGeometry y="215" width="310" as="geometry" height="110" x="1095" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_blob" value="&lt;b style='font-size:13px;'&gt;Blob Storage&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Managed Identity · Arquivos]&lt;/span&gt;">
+          <mxGeometry y="355" width="310" as="geometry" height="110" x="1095" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_sb" value="&lt;b style='font-size:13px;'&gt;Service Bus Premium&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Private Link + DLQ]&lt;/span&gt;">
+          <mxGeometry y="495" width="310" as="geometry" height="110" x="1095" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_dyn" value="&lt;b style='font-size:13px;'&gt;Dynatrace&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[APM e alertas]&lt;/span&gt;">
+          <mxGeometry y="540" width="260" as="geometry" height="85" x="325" />
+        </mxCell>
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_dbx" value="&lt;b style='font-size:13px;'&gt;Databricks -&gt; BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[KPIs mensais]&lt;/span&gt;">
+          <mxGeometry y="655" width="260" as="geometry" height="85" x="325" />
+        </mxCell>
+        <mxCell id="d_e1" parent="1" source="d_usr" value="HTTPS" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_swa">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e2" parent="1" source="d_swa" value="SSO" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="d_aad">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e3" parent="1" source="d_swa" value="/api/bff/*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_bff">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e4" parent="1" source="d_bff" value="HTTP Interno" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_api">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e5" parent="1" source="d_api" value="Private Link" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_sql">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e6" parent="1" source="d_api" value="Managed Identity" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_blob">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e7" parent="1" source="d_wrk" value="Private Link" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_sql">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e8" parent="1" source="d_wrk" value="Managed Identity" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_blob">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e9" parent="1" source="d_wrk" value="Private Link" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_sb">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e10" parent="1" source="d_wrk" value="Logs" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="d_dyn">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="d_e11" parent="1" source="d_wrk" value="BI" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="d_dbx">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-data-34" name="Anexo · Dados (34 Tabelas)">
     <mxGraphModel fold="1" pageWidth="1580" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="960" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="db_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;Modelo de Dados Completo — SQL Server (6 Schemas · 34 Tabelas)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Linguagem Ubíqua 1:1 Banco ↔ Domínio (ADR-09): Tabelas no Plural · PK {Singular}Id · FKs {Entidade}Id{Ação}&lt;/span&gt;&lt;/div&gt;">
+        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="db_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;Anexo · Modelo de Dados Completo — SQL Server (6 Schemas · 34 Tabelas)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Linguagem Ubíqua 1:1 Banco ↔ Domínio (ADR-09): Tabelas no Plural · PK {Singular}Id · FKs {Entidade}Id{Ação}&lt;/span&gt;&lt;/div&gt;">
           <mxGeometry y="20" width="1520" as="geometry" height="55" x="30" />
         </mxCell>
         <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#EFF6FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="db_s1" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Schema [cases] — Core de Casos, Pendências &amp; Acessos (12 tabelas)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Write Model]&lt;/span&gt;&lt;/div&gt;">
@@ -507,7 +495,7 @@
         <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#08427B;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="db_s5" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Schemas [audit] &amp; [outbox] (2 tabelas)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Imutabilidade &amp; Mensageria]&lt;/span&gt;&lt;/div&gt;">
           <mxGeometry y="560" width="720" as="geometry" height="270" x="30" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="db_a1" value="&lt;b style='font-size:13px;'&gt;[audit].[AuditLogs] (1)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Append-Only · SEC / FINRA]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;AuditLogId (PK) · EventId (UK) · CaseId · EntityType · ActionType&lt;br/&gt;UserIdActor · BeforeValueJson · AfterValueJson · TimestampUtc&lt;/span&gt;">
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="db_a1" value="&lt;b style='font-size:13px;'&gt;[audit].[AuditLogs] (1)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Append-Only · SEC / FINRA]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;AuditLogId (PK) · EventId · CaseId · EntityType · ActionType&lt;br/&gt;UserIdActor · BeforeValueJson · AfterValueJson · TimestampUtc&lt;/span&gt;">
           <mxGeometry y="630" width="330" as="geometry" height="165" x="50" />
         </mxCell>
         <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=10;" id="db_o1" value="&lt;b style='font-size:13px;'&gt;[outbox].[OutboxMessages] (1)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Transactional Outbox ACID]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;OutboxMessageId (PK) · EventType · DestinationTopic&lt;br/&gt;PayloadJson · OccurredOnUtc · ProcessedOnUtc (índice filtrado)&lt;/span&gt;">
@@ -522,7 +510,7 @@
         <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="db_rd2" value="&lt;b style='font-size:13px;'&gt;[read].[Case360Projections]&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Visão 360°]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;CaseId (PK) · TotalCustodianBalanceUsd&lt;br/&gt;DeclaredNetWorthUsd · DivergencePercent · CurrentRiskRating&lt;/span&gt;">
           <mxGeometry y="630" width="240" as="geometry" height="165" x="1060" />
         </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="db_rd3" value="&lt;b style='font-size:13px;'&gt;[read].[DashboardMetrics]&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[KPIs Mensais BI]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;DashboardMetricId (PK)&lt;br/&gt;ReferenceMonth · MetricCode · MetricValue&lt;/span&gt;">
+        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="db_rd3" value="&lt;b style='font-size:13px;'&gt;[read].[DashboardMetrics]&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[KPIs Mensais BI]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;DashboardMetricId (PK)&lt;br/&gt;ReferenceMonth · MetricName · DimensionKey · MetricValue&lt;/span&gt;">
           <mxGeometry y="630" width="205" as="geometry" height="165" x="1315" />
         </mxCell>
         <mxCell id="db_l1" parent="1" source="db_c1" value="CaseId" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="db_c2">
@@ -538,98 +526,6 @@
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
         <mxCell id="db_l5" parent="1" source="db_o1" value="Service Bus → CqrsProjectionWorker (MERGE)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="db_rd1">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="c4-deployment" name="Deployment (Azure · XP)">
-    <mxGraphModel fold="1" pageWidth="1520" dx="1422" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="920" dy="794" gridSize="10" pageScale="1" page="1" arrows="1">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Segoe UI;" id="d_title" value="&lt;div style='text-align:left;'&gt;&lt;b style='font-size:18px;color:#0F172A;'&gt;C4 · Deployment View — Produção Azure / XP Offshore&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;color:#475569;'&gt;Mapeamento físico em cloud Azure (Private Endpoints, Managed Identity, Key Vault, Dynatrace e Databricks/Power BI)&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="20" width="1460" as="geometry" height="55" x="30" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#052E56;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_usr" value="&lt;b style='font-size:13px;'&gt;Browser Corporativo&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Analistas &amp; Executores]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Acesso via VPN / Entra ID SSO.&lt;/span&gt;">
-          <mxGeometry y="180" width="200" as="geometry" height="110" x="30" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#0B4884;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_az" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Microsoft Azure (Subscription XP Offshore)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Cloud Environment · VNet Privada]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="95" width="1190" as="geometry" height="770" x="280" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#438DD5;fillColor=#F0F9FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_edge" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Edge &amp; Identity&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Azure Managed Edge]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="155" width="310" as="geometry" height="310" x="310" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1168BD;fillColor=#EFF6FF;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_aks" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;AKS / Azure App Service&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Compute · VNet Privada]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="155" width="370" as="geometry" height="430" x="660" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#1A365D;fillColor=#F1F5F9;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_paas" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Dados &amp; Mensageria (Private Endpoints)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Azure PaaS]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="155" width="370" as="geometry" height="500" x="1070" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;strokeWidth=2;strokeColor=#6B7280;fillColor=#F8FAFC;verticalAlign=top;align=left;fontFamily=Segoe UI;container=0;" id="d_obs" value="&lt;div style='text-align:left;padding:6px 10px;'&gt;&lt;b style='font-size:13px;color:#1E293B;'&gt;Observabilidade &amp; BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;color:#64748B;'&gt;[Monitoring &amp; Analytics]&lt;/span&gt;&lt;/div&gt;">
-          <mxGeometry y="510" width="310" as="geometry" height="320" x="310" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_swa" value="&lt;b style='font-size:13px;'&gt;Azure Front Door / Static Web Apps&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Frontend Hosting]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;React + TS SPA (Product Setup · Work Hub).&lt;/span&gt;">
-          <mxGeometry y="215" width="260" as="geometry" height="95" x="335" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_aad" value="&lt;b style='font-size:13px;'&gt;Azure AD (Entra ID) + Key Vault&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Identity &amp; Secrets]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;OIDC/JWT, grupos RBAC e segredos via Managed Identity.&lt;/span&gt;">
-          <mxGeometry y="340" width="260" as="geometry" height="100" x="335" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_bff" value="&lt;b style='font-size:13px;'&gt;Compliance.Bff&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET · Auto-scale]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Data Masking (SAR/COAF) + Trava 403.&lt;/span&gt;">
-          <mxGeometry y="215" width="310" as="geometry" height="95" x="690" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_api" value="&lt;b style='font-size:13px;'&gt;Compliance.Api&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET · Auto-scale]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;DDD + CQRS + Outbox (rede interna).&lt;/span&gt;">
-          <mxGeometry y="340" width="310" as="geometry" height="95" x="690" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#2E6295;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_wrk" value="&lt;b style='font-size:13px;'&gt;Compliance.Workers&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[.NET · Background]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;7 serviços assíncronos (Outbox, Intake, CQRS, XP Flows).&lt;/span&gt;">
-          <mxGeometry y="465" width="310" as="geometry" height="95" x="690" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_sql" value="&lt;b style='font-size:13px;'&gt;Azure SQL Database / MI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Private Endpoint · TDE · PITR]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;ComplianceTaskManager (6 Schemas · 34 Tabelas).&lt;/span&gt;">
-          <mxGeometry y="215" width="310" as="geometry" height="120" x="1100" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_blob" value="&lt;b style='font-size:13px;'&gt;Azure Storage Account (Blob)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Managed Identity · WORM]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;intake-batches · case-evidences.&lt;/span&gt;">
-          <mxGeometry y="365" width="310" as="geometry" height="120" x="1100" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#2B6CB0;strokeColor=#1A365D;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_sb" value="&lt;b style='font-size:13px;'&gt;Azure Service Bus Premium&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Private Endpoint + DLQ]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;domain-events · intake-events · critical-access-audit.&lt;/span&gt;">
-          <mxGeometry y="515" width="310" as="geometry" height="120" x="1100" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_dyn" value="&lt;b style='font-size:13px;'&gt;Dynatrace&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[APM &amp; Observabilidade]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Traces distribuídos, métricas de SLA e alertas de DLQ.&lt;/span&gt;">
-          <mxGeometry y="570" width="260" as="geometry" height="100" x="335" />
-        </mxCell>
-        <mxCell vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#6B7280;strokeColor=#4B5563;fontColor=#FFFFFF;fontFamily=Segoe UI;verticalAlign=middle;align=center;spacing=8;" id="d_dbx" value="&lt;b style='font-size:13px;'&gt;Databricks -&gt; Power BI&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10px;opacity:0.9;'&gt;[Bronze · Fechamento Mensal]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Até 10 KPIs regulatórios (SEC/FINRA/FinCEN).&lt;/span&gt;">
-          <mxGeometry y="700" width="260" as="geometry" height="100" x="335" />
-        </mxCell>
-        <mxCell id="d_e1" parent="1" source="d_usr" value="HTTPS" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_swa">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e2" parent="1" source="d_swa" value="OIDC / JWT" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="d_aad">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e3" parent="1" source="d_swa" value="HTTPS /api/bff/*" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_bff">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e4" parent="1" source="d_bff" value="HTTP Interno" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_api">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e5" parent="1" source="d_api" value="TDS (Private Link)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_sql">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e6" parent="1" source="d_api" value="HTTPS (MI)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_blob">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e7" parent="1" source="d_wrk" value="TDS (Private Link)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_sql">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e8" parent="1" source="d_wrk" value="HTTPS (MI)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_blob">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e9" parent="1" source="d_wrk" value="AMQP (Private Link)" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;" target="d_sb">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e10" parent="1" source="d_wrk" value="OTLP" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="d_dyn">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="d_e11" parent="1" source="d_wrk" value="Raw Export" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#475569;strokeWidth=1.5;fontColor=#1E293B;fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#FFFFFF;endArrow=classic;endFill=1;dashed=1;dashPattern=6 4;" target="d_dbx">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
       </root>

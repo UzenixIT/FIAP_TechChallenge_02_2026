@@ -1,9 +1,11 @@
 # C4 · Nível 4 — Code (Agregados Críticos & Padrões)
 
-No C4 Model, o **Nível 4 (Code)** é reservado apenas às partes mais críticas do sistema onde invariantes de negócio e segurança exigem precisão de classe/método. Abaixo estão os dois diagramas centrais do *Compliance Task Manager*:
+### Por que Documentar este Nível no Código?
+No C4 Model, o **Nível 4 (Code)** é aplicado de forma seletiva apenas às partes de **maior risco regulatório ou complexidade arquitetural**, onde um erro de modelagem poderia gerar falha de auditoria, quebra de sigilo ou violação de segregação de funções.
 
-1. **Agregados de Domínio (`Compliance.Domain`)** — 100% puros (zero EF/Dapper/HTTP) seguindo a convenção ubíqua 1:1 com o SQL Server (`{Singular}Id` e `{Entidade}Id{Ação}`).
-2. **Orquestração CQRS + GoF Strategy (`Compliance.Application`)** — como comandos são despachados e como a máquina de 9 estados evita `switch` rígidos (SOLID OCP).
+Aqui documentamos dois pilares implementados em `Compliance.Domain` e `Compliance.Application`:
+1. **Agregados de Domínio (`Compliance.Domain`):** entidades ricas com construtores privados, métodos de fábrica (`Open`, `Create`, `Request`) e métodos de transição que validam invariantes antes de qualquer escrita no banco — seguindo a convenção ubíqua 1:1 Banco ↔ C# (`{Singular}Id` e `{Entidade}Id{Ação}` — [ADR-09](../04_adrs.md)).
+2. **Orquestração CQRS + GoF Strategy (`Compliance.Application`):** como comandos são despachados sem acoplar controllers a handlers e como a máquina de 9 estados de pendências permanece aberta para extensão e fechada para modificação (SOLID OCP).
 
 ---
 
@@ -134,9 +136,9 @@ classDiagram
 ```
 
 ### Invariantes Protegidas em Código
-* **Deduplicação (`CaseMaster` + `DeduplicationKey`):** chave determinística `ClientId::TaxId::CaseType` impede abertura de casos duplicados enquanto houver caso aberto; novas entradas viram linhas em `cases.Occurrences` ([CaseMaster.cs](../../../src/Compliance.Domain/Cases/Entities/CaseMaster.cs#L41-L93)).
-* **Encerramento & Validação Privativos (`#E` / `#I`):** `CaseMaster.Close(...)` e `PendingItem.ValidateAndConclude(...)` rejeitam qualquer ator cujo `isCompliance == false` ([PendingItem.cs](../../../src/Compliance.Domain/Cases/Entities/PendingItem.cs#L95-L106)).
-* **Segregação de Funções (`SoD`):** `EnforcementOrder.Approve(...)` bloqueia `userIdApprove == UserIdRequest` e exige confirmação explícita de irreversibilidade para `EnforcementAction.Encerramento` — espelhado pela constraint SQL `CK_EnforcementOrders_SoD` ([EnforcementOrder.cs](../../../src/Compliance.Domain/Enforcement/Entities/EnforcementOrder.cs#L40-L52)).
+* **Deduplicação (`CaseMaster` + `DeduplicationKey`):** chave determinística `ClientId::TaxId::CaseType` impede abertura de casos duplicados enquanto houver caso aberto; novas entradas viram linhas em `cases.Occurrences` (`CaseMaster.cs`).
+* **Encerramento & Validação Privativos (`#E` / `#I`):** `CaseMaster.Close(...)` e `PendingItem.ValidateAndConclude(...)` rejeitam qualquer ator cujo `isCompliance == false` (`PendingItem.cs`).
+* **Segregação de Funções (`SoD`):** `EnforcementOrder.Approve(...)` bloqueia `userIdApprove == UserIdRequest` e exige confirmação explícita de irreversibilidade para `EnforcementAction.Encerramento` — espelhado pela constraint SQL `CK_EnforcementOrders_SoD` (`EnforcementOrder.cs`).
 
 ---
 

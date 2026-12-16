@@ -1,6 +1,17 @@
 # C4 · Nível 1 — System Context (Contexto do Sistema)
 
-Este diagrama posiciona o **Compliance Task Manager** como uma unidade única dentro do ecossistema da **XP Offshore / US**, destacando todas as personas que interagem com a plataforma e todos os sistemas externos (upstream e downstream).
+### Objetivo & Problema de Negócio
+O **Compliance Task Manager** é a plataforma central da **XP Offshore / US** para orquestrar investigações, pendências operacionais, prazos regulatórios (SLA BR/US) e medidas restritivas de clientes offshore sob exigência da **SEC, FINRA, FinCEN/BSA e LGPD**.
+
+O sistema resolve quatro dores críticas da operação atual:
+* **Fragmentação e duplicidade de alertas:** alertas vindos de várias fontes (LexisNexis, monitoramento transacional, Wires/ACH, Compliance BR e planilhas em lote) passam por um **funil único de Intake com deduplicação automática**, evitando casos duplicados para o mesmo cliente e problema em aberto.
+* **Governança de SLA e fluxo de trabalho:** substitui controles manuais por uma **máquina de 9 estados**, prazos úteis configuráveis por tipo de pendência e trava privativa para que apenas o Compliance valide ou encerre demandas (`#E` / `#I`).
+* **Sigilo regulatório e segregação de funções (SoD):** protege dados sensíveis de **SAR / COAF** contra exposição a áreas não autorizadas e garante dupla validação (`UserIdApprove != UserIdRequest`) em medidas restritivas/encerramento de contas nos custodiantes US.
+* **Rastreabilidade para auditoria:** toda mutação de estado e toda leitura de dado sigiloso gera trilha imutável (*append-only*), pronta para fiscalização regulatória e fechamento mensal no BI.
+
+### Fronteira do Sistema (O que fica dentro × O que fica fora)
+* **Dentro do Compliance Task Manager:** 100% da lógica de negócio de Compliance (casos, ocorrências, deduplicação, 9 estados, motor de SLA, checklist/evidências, qualificação de risco, aprovações SoD, sigilo SAR/COAF e auditoria imutável).
+* **Fora do sistema (sistemas externos integrados):** autenticação corporativa (**Azure AD / Entra ID**), disparo de alertas de origem (**LexisNexis, Transacional, Wires, Compliance BR**), canal leve de exibição ao analista (**XP Flows — ADR-07**), execução final de bloqueio/encerramento nos **Custodiantes US** (**Apex, Pershing e Interactive Brokers**), BI corporativo (**Databricks / Power BI**) e observabilidade (**Dynatrace**).
 
 ---
 
@@ -8,36 +19,30 @@ Este diagrama posiciona o **Compliance Task Manager** como uma unidade única de
 
 ```mermaid
 flowchart TB
-    %% Perfis de Usuários
-    P_COMP["Analista de Compliance\n(Compliance Offshore US)\nInvestiga casos, valida checklists,\nimporta lotes e gerencia SAR/COAF"]
-    P_EXEC["Executor Operacional\n(Operations · Sales · Daily Bankers)\nTrata pendências atribuídas\ne envia evidências para validação"]
-    P_SUP["Supervisor / Auditor\n(Liderança & Auditoria)\nAprova medidas com SoD\ne acompanha SLAs e auditoria"]
+    P_COMP["Analista de Compliance\nInvestiga, valida e encerra casos"]
+    P_EXEC["Executor Operacional\nTrata pendências atribuídas"]
+    P_SUP["Supervisor / Auditor\nAprova SoD e audita SLAs"]
 
-    %% Sistema em foco
-    SYS["Compliance Task Manager\n(Plataforma XP Offshore · SEC / FINRA / FinCEN / LGPD)\nCasos, deduplicação, 9 estados, SLA BR/US,\nsigilo SAR/COAF, SoD e auditoria imutável"]
+    SYS["Compliance Task Manager\nGestão de Casos, SLA, SoD e Auditoria"]
 
-    %% Sistemas Externos
-    EXT_AAD["Azure AD (Entra ID)\nLogin corporativo SSO e perfis"]
-    EXT_DYN["Dynatrace\nMonitoramento, logs e alertas"]
-    EXT_INTAKE["Fontes de Alertas\n(LexisNexis · Transacional · Wires · BR)\nEnviam alertas de risco e compliance"]
-    EXT_XPF["XP Flows (ADR-07)\nCanal leve de exibição ao analista\ne retorno do status da tratativa"]
-    EXT_CUST["Custodiantes US\n(Apex · Pershing · Interactive Brokers)\nExecutam bloqueios e encerramentos"]
-    EXT_BI["Databricks & Power BI\nFechamento mensal e KPIs regulatórios"]
+    EXT_INTAKE["Fontes de Alertas\nLexisNexis · Transacional · Wires · BR"]
+    EXT_AAD["Azure AD (Entra ID)\nLogin SSO e perfis"]
+    EXT_XPF["XP Flows (ADR-07)\nCanal leve de ação e retorno"]
+    EXT_CUST["Custodiantes US\nApex · Pershing · IB"]
+    EXT_BI["Databricks & Power BI\nFechamento mensal e KPIs"]
+    EXT_DYN["Dynatrace\nMonitoramento e logs"]
 
-    %% Relacionamentos
-    P_COMP -- "Gerencia casos, valida e importa lotes" --> SYS
-    P_EXEC -- "Executa pendências (SAR/COAF ocultos)" --> SYS
-    P_SUP -- "Aprova medidas (SoD) e audita" --> SYS
+    P_COMP -- "Casos, validação e lotes" --> SYS
+    P_EXEC -- "Pendências e evidências" --> SYS
+    P_SUP -- "Aprovações e auditoria" --> SYS
+    EXT_INTAKE -- "Alertas" --> SYS
 
-    EXT_INTAKE -- "Alertas (API / Fila)" --> SYS
-    SYS -- "Autenticação SSO" --> EXT_AAD
-    SYS -- "Envia contexto da tarefa" --> EXT_XPF
-    EXT_XPF -- "Devolve status da ação" --> SYS
-    SYS -- "Ordens aprovadas (SoD)" --> EXT_CUST
-    SYS -- "Dados para BI" --> EXT_BI
+    SYS -- "SSO" --> EXT_AAD
+    SYS <-->|"Despacho / Status"| EXT_XPF
+    SYS -- "Ordens SoD" --> EXT_CUST
+    SYS -. "Dados BI" .-> EXT_BI
     SYS -. "Telemetria" .-> EXT_DYN
 
-    %% Estilização C4
     classDef person fill:#08427B,stroke:#052E56,color:#FFFFFF,font-weight:bold
     classDef system fill:#1168BD,stroke:#0B4884,color:#FFFFFF,font-weight:bold
     classDef external fill:#6B7280,stroke:#4B5563,color:#FFFFFF
@@ -54,7 +59,7 @@ flowchart TB
 | Persona | Perfil / Grupo | Capacidades Principais | Restrições de Segurança |
 | :--- | :--- | :--- | :--- |
 | **Analista de Compliance** | `Compliance` (`COMPLIANCE_OFFSHORE`) | Abrir/encerrar casos, importar lotes CSV/XLSX, validar ou devolver pendências, visualizar SAR/COAF, consultar Auditoria | Toda leitura de caso com SAR/COAF gera trilha `CriticalDataAccessed` |
-| **Executor Operacional** | `Operations`, `Sales`, `DailyBankers` | Aceitar pendências da sua fila/grupo, anexar evidências, aguardar terceiros (`#G`), submeter para validação | **Data Masking** de SAR/COAF no BFF; bloqueio `403 Forbidden` em `/audit`, `/work/validation` e `/intake/batches` |
+| **Executor Operacional** | `Operations`, `Sales` | Aceitar pendências da sua fila/grupo, anexar evidências, aguardar terceiros (`#G`), submeter para validação | **Data Masking** de SAR/COAF no BFF; bloqueio `403 Forbidden` em `/audit`, `/work/validation` e `/intake/batches` |
 | **Supervisor / Auditor** | `Supervisor` / Compliance Officer | Aprovar ordens de enforcement com **Segregação de Funções (SoD)** (`UserIdApprove != UserIdRequest`) e acompanhar SLAs | Não pode aprovar ordens solicitadas por si mesmo (trava de Domínio + `CK_EnforcementOrders_SoD` no SQL) |
 
 ---
@@ -63,10 +68,10 @@ flowchart TB
 
 | Sistema Externo | Direção | Papel na Arquitetura | Referência |
 | :--- | :---: | :--- | :--- |
-| **Azure AD (Entra ID)** | Saída / SSO | Identidade corporativa, emissão de JWT e mapeamento de grupos RBAC | [ADR-06](../04_adrs.md) |
-| **Fontes de Alertas** (LexisNexis, Transacional, Wires, Compliance BR) | Entrada | Ingestão padronizada de alertas via HTTP (`POST /internal/intake/alerts`) ou tópico `intake-events` | [IntakeController.cs](../../../src/Compliance.Api/Controllers/IntakeController.cs) |
+| **Azure AD (Entra ID)** | Saída / SSO | Identidade corporativa, emissão de JWT e mapeamento de grupos RBAC | [ADR-08](../04_adrs.md) |
+| **Fontes de Alertas** (LexisNexis, Transacional, Wires, Compliance BR) | Entrada | Ingestão padronizada de alertas via HTTP (`POST /internal/intake/alerts`) ou tópico `intake-events` | `IntakeController.cs` |
 | **XP Flows** | Bidirecional | **ADR-07:** atua estritamente como canal leve para exibir informações do caso ao analista e devolver o status da ação. 100% da lógica de negócio permanece no Compliance Task Manager | [ADR-07](../04_adrs.md) |
-| **Custodiantes US** (Apex, Pershing, IB) | Saída | Execução de medidas restritivas/encerramento após aprovação com SoD (Apex via API; Pershing e IB via fluxo assistido) | [EnforcementOrder.cs](../../../src/Compliance.Domain/Enforcement/Entities/EnforcementOrder.cs) |
+| **Custodiantes US** (Apex, Pershing, IB) | Saída | Execução de medidas restritivas/encerramento após aprovação com SoD (Apex via API; Pershing e IB via fluxo assistido) | `EnforcementOrder.cs` |
 | **Databricks & Power BI** | Saída | Consumo de dados consolidados (camada Bronze) para fechamento mensal e até 10 KPIs regulatórios | [05_contratos_e_topologia.md](../05_contratos_e_topologia.md) |
 | **Dynatrace** | Saída (Passiva) | APM, traces distribuídos e alertas operacionais de Workers/APIs | — |
 

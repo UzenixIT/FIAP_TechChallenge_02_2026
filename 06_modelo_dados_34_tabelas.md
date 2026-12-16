@@ -1,12 +1,12 @@
 # Modelo de Dados Completo — Todas as 34 Tabelas (6 Schemas)
 
-O banco **`ComplianceTaskManager`** (SQL Server) concentra **100% das 34 tabelas** organizadas em **6 schemas isolados**, seguindo rigorosamente a convenção de **Linguagem Ubíqua 1:1 Banco ↔ Domínio (ADR-09)**:
+O banco **`ComplianceTaskManager`** (SQL Server) concentra **100% das 34 tabelas** organizadas em **6 schemas isolados**, seguindo rigorosamente a convenção de **Linguagem Ubíqua 1:1 Banco ↔ Domínio ([ADR-09](../04_adrs.md))**:
 
 * **Tabelas sempre no plural** (`Cases`, `Occurrences`, `PendingItems`, `Users`, `AuditLogs`, `BatchImports`, etc.).
 * **Chave primária `{Singular}Id`** (`CaseId`, `OccurrenceId`, `PendingItemId`, `UserId`, `AuditLogId`, `BatchImportId`, etc.).
 * **FKs de atores/papéis `{Entidade}Id{Ação}`** (`UserIdCreate`, `UserIdAssigned`, `UserIdRequest`, `UserIdApprove`, `UserIdUpload`, `UserIdActor`, `GroupIdAssigned`, `PendingItemIdPrerequisite`).
 
-Para manter os diagramas sempre limpos e legíveis, as **34 tabelas** estão divididas em **3 diagramas ER completos** (`12 + 11 + 11 = 34 tabelas`).
+Para manter os diagramas sempre limpos e legíveis, as **34 tabelas** estão divididas em **3 diagramas ER completos** (`12 + 11 + 11 = 34 tabelas`), com **100% dos nomes de tabelas e colunas validados diretamente contra os scripts SQL em `database/02_tables/`**.
 
 ---
 
@@ -16,16 +16,17 @@ Para manter os diagramas sempre limpos e legíveis, as **34 tabelas** estão div
 erDiagram
     CASES ||--o{ OCCURRENCES : "agrupa (deduplicacao)"
     CASES ||--o{ PENDING_ITEMS : "gera trabalho"
-    PENDING_TYPES ||--o{ PENDING_ITEMS : "parametriza SLA (11 tipos)"
+    PENDING_TYPES ||--o{ PENDING_ITEMS : "parametriza SLA"
     PENDING_ITEMS ||--o{ PENDING_ITEMS : "pre-requisito"
-    PENDING_ITEMS ||--o{ PENDING_CHECKLISTS : "itens de evidencia"
+    PENDING_ITEMS ||--o{ PENDING_CHECKLISTS : "evidencias"
     PENDING_ITEMS ||--o{ PENDING_TRANSITIONS : "historico 9 estados"
     PENDING_ITEMS ||--o{ SLA_EXTENSION_REQUESTS : "prorrogacoes"
+    RETURN_REASONS ||--o{ PENDING_ITEMS : "ultimo motivo"
     RETURN_REASONS ||--o{ PENDING_TRANSITIONS : "motivo devolucao"
 
     GROUPS ||--o{ CASES : "grupo responsavel"
     GROUPS ||--o{ PENDING_ITEMS : "grupo executor"
-    GROUPS ||--o{ GROUP_PERMISSIONS : "matriz de permissoes"
+    GROUPS ||--o{ GROUP_PERMISSIONS : "matriz permissoes"
     PENDING_TYPES ||--o{ GROUP_PERMISSIONS : "escopo por tipo"
     GROUPS ||--o{ USER_GROUPS : "membros"
     USERS ||--o{ USER_GROUPS : "pertence"
@@ -63,12 +64,14 @@ erDiagram
         nvarchar UserIdAssigned
         nvarchar SlaStatus
         bit IsSlaSuspended
+        uniqueidentifier ReturnReasonId FK
     }
     PENDING_CHECKLISTS {
         uniqueidentifier PendingChecklistId PK
         uniqueidentifier PendingItemId FK
         nvarchar Label
         nvarchar Status
+        nvarchar BlobUri
         nvarchar FileName
         bit ComplianceApproved
     }
@@ -90,13 +93,14 @@ erDiagram
         uniqueidentifier PendingItemId FK
         nvarchar FromState
         nvarchar ToState
+        nvarchar Action
         uniqueidentifier ReturnReasonId FK
         nvarchar UserIdActor
     }
     SLA_EXTENSION_REQUESTS {
         uniqueidentifier SlaExtensionRequestId PK
         uniqueidentifier PendingItemId FK
-        int RequestedExtraDays
+        int AdditionalBusinessDays
         nvarchar Status
         nvarchar UserIdRequest
         nvarchar UserIdApprove
@@ -105,6 +109,7 @@ erDiagram
         uniqueidentifier GroupId PK
         nvarchar Code UK
         nvarchar Name
+        nvarchar AzureAdGroupId
         bit IsComplianceGroup
     }
     GROUP_PERMISSIONS {
@@ -118,10 +123,11 @@ erDiagram
     }
     USERS {
         uniqueidentifier UserId PK
-        nvarchar EntraObjectId UK
+        nvarchar ExternalUserId UK
         nvarchar DisplayName
         nvarchar Email
         nvarchar Role
+        bit IsApprover
     }
     USER_GROUPS {
         uniqueidentifier UserId PK,FK
@@ -136,22 +142,22 @@ erDiagram
 ```mermaid
 erDiagram
     CUSTOMERS ||--o{ CASES : "possui casos (ClientId)"
-    CASES ||--o{ BR_ALERTS : "alertas vindos do BR"
+    CASES ||--o{ BR_ALERTS : "alertas BR"
     CASES ||--o{ BR_US_DIVERGENCES : "divergencias BR-US"
     BR_ALERTS ||--o{ BR_US_DIVERGENCES : "origina"
-    CASES ||--o{ SAR_RECORDS : "registros SAR sigilosos"
-    CASES ||--o{ COMMUNICATIONS : "envios ao cliente/area"
+    CASES ||--o{ SAR_RECORDS : "registros SAR"
+    CASES ||--o{ COMMUNICATIONS : "envios"
     COMMUNICATION_TEMPLATES ||--o{ COMMUNICATIONS : "template neutro COAF"
-    CASES ||--o{ NOTIFICATIONS : "avisos e alertas internos"
-    CASES ||--o{ XP_FLOWS_DISPATCHES : "despachos canal XP Flows"
-    CASES ||--o{ CASE_DOCUMENTS : "documentos no Blob"
-    CASES ||--o{ MONTHLY_FOLLOW_UP_RUNS : "acompanhamento mensal"
+    CASES ||--o{ NOTIFICATIONS : "avisos internos"
+    CASES ||--o{ XP_FLOWS_DISPATCHES : "despachos XP Flows"
+    CASES ||--o{ CASE_DOCUMENTS : "documentos Blob"
+    CASES ||--o{ MONTHLY_FOLLOW_UP_RUNS : "follow-up mensal"
     BATCH_IMPORTS ||--o{ OCCURRENCES : "origina alertas em lote"
 
     CUSTOMERS {
         uniqueidentifier CustomerId PK
         nvarchar ClientId UK
-        nvarchar ClientName
+        nvarchar FullName
         nvarchar TaxId
         nvarchar RiskRating
         decimal DeclaredNetWorthUsd
@@ -159,42 +165,51 @@ erDiagram
     BR_ALERTS {
         uniqueidentifier BrAlertId PK
         uniqueidentifier CaseId FK
-        nvarchar OriginCategory
+        nvarchar ExternalBrAlertId
+        nvarchar AlertCategory
+        bit HasCoafSecrecy
         nvarchar OutcomeDecision
         nvarchar UserIdAcknowledge
+        nvarchar UserIdDecide
     }
     BR_US_DIVERGENCES {
         uniqueidentifier BrUsDivergenceId PK
         uniqueidentifier CaseId FK
         uniqueidentifier BrAlertId FK
-        nvarchar DivergenceType
-        nvarchar UserIdDecide
+        nvarchar BrMeasure
+        nvarchar UsDecision
+        nvarchar UserIdAuthor
     }
     COMMUNICATION_TEMPLATES {
         uniqueidentifier CommunicationTemplateId PK
         nvarchar Code UK
-        nvarchar Channel
-        bit IsCoafNeutral
+        nvarchar Name
+        bit IsNeutralSecrecyTemplate
     }
     COMMUNICATIONS {
         uniqueidentifier CommunicationId PK
         uniqueidentifier CaseId FK
         uniqueidentifier CommunicationTemplateId FK
-        nvarchar Recipient
+        nvarchar Channel
+        nvarchar RecipientType
+        nvarchar RecipientAddress
         nvarchar UserIdSend
     }
     SAR_RECORDS {
         uniqueidentifier SarRecordId PK
         uniqueidentifier CaseId FK
-        nvarchar FilingNumber
+        nvarchar SarReferenceNumber
         nvarchar Status
-        nvarchar UserIdAuthor
+        nvarchar Origin
+        nvarchar UserIdResponsible
     }
     NOTIFICATIONS {
         uniqueidentifier NotificationId PK
-        uniqueidentifier CaseId FK
-        nvarchar Channel
         nvarchar UserIdRecipient
+        uniqueidentifier CaseId
+        uniqueidentifier PendingItemId
+        nvarchar TriggerType
+        nvarchar Title
         bit IsRead
     }
     XP_FLOWS_DISPATCHES {
@@ -209,6 +224,7 @@ erDiagram
         uniqueidentifier CaseDocumentId PK
         uniqueidentifier CaseId FK
         nvarchar DocumentType
+        nvarchar SourceRepository
         nvarchar FileName
         nvarchar BlobUri
         nvarchar UserIdUpload
@@ -242,48 +258,55 @@ erDiagram
     CASES ||--o{ RISK_QUALIFICATIONS : "qualifica procedencia"
     CUSTOMERS ||--o{ CLIENT_RISK_HISTORIES : "reescore em cascata"
     CUSTOMERS ||--o{ ACCOUNT_BALANCES : "saldo por custodiante"
-    CASES ||--o{ FULL_ONBOARDING_REQUESTS : "gatilho full onboarding"
+    CASES ||--o{ FULL_ONBOARDING_REQUESTS : "full onboarding"
 
-    CASES ||--o{ ENFORCEMENT_ORDERS : "medidas restritivas SoD"
-    CUSTODIAN_CAPABILITIES ||--o{ ENFORCEMENT_ORDERS : "regras por custodiante"
+    CASES ||--o{ ENFORCEMENT_ORDERS : "medidas SoD"
+    CUSTODIAN_CAPABILITIES ||--o{ ENFORCEMENT_ORDERS : "regras custodiante"
 
-    CASES ||--o{ AUDIT_LOGS : "trilha imutavel append-only"
-    CASES ||--o{ OUTBOX_MESSAGES : "eventos transacionais"
+    CASES ||--o{ AUDIT_LOGS : "trilha append-only"
+    CASES ||--o{ OUTBOX_MESSAGES : "eventos ACID"
 
-    CASES ||--|| CASE_QUEUE_PROJECTIONS : "projecao CQRS fila"
-    CASES ||--|| CASE_360_PROJECTIONS : "projecao CQRS visao 360"
-    DASHBOARD_METRICS ||--o{ CASE_QUEUE_PROJECTIONS : "agrega KPIs mensais"
+    CASES ||--|| CASE_QUEUE_PROJECTIONS : "projecao fila"
+    CASES ||--|| CASE_360_PROJECTIONS : "projecao 360"
+    DASHBOARD_METRICS ||--o{ CASE_QUEUE_PROJECTIONS : "agrega KPIs"
 
     RISK_QUALIFICATIONS {
         uniqueidentifier RiskQualificationId PK
-        uniqueidentifier CaseId FK
-        nvarchar ProvenanceClassification
+        uniqueidentifier CaseId
+        nvarchar ClientId
+        nvarchar SourceType
+        nvarchar Classification
         nvarchar UserIdClassify
     }
     CLIENT_RISK_HISTORIES {
         uniqueidentifier ClientRiskHistoryId PK
         nvarchar ClientId
+        uniqueidentifier CaseId
         nvarchar PreviousRating
         nvarchar NewRating
+        int CascadedAccountsCount
         nvarchar UserIdChange
     }
     ACCOUNT_BALANCES {
         uniqueidentifier AccountBalanceId PK
         nvarchar ClientId
         nvarchar Custodian
+        nvarchar AccountNumber
         decimal BalanceUsd
-        date SnapshotDate
+        datetime2 SnapshotAtUtc
     }
     FULL_ONBOARDING_REQUESTS {
         uniqueidentifier FullOnboardingRequestId PK
-        uniqueidentifier CaseId FK
+        uniqueidentifier CaseId
+        nvarchar ClientId
         nvarchar TriggerReason
         nvarchar Status
         nvarchar UserIdRequest
     }
     ENFORCEMENT_ORDERS {
         uniqueidentifier EnforcementOrderId PK
-        uniqueidentifier CaseId FK
+        uniqueidentifier CaseId
+        nvarchar ClientId
         nvarchar Custodian
         nvarchar ActionType
         nvarchar Status
@@ -293,13 +316,15 @@ erDiagram
     }
     CUSTODIAN_CAPABILITIES {
         uniqueidentifier CustodianCapabilityId PK
-        nvarchar Custodian UK
-        bit SupportsApiBlock
-        bit SupportsApiClosure
+        nvarchar Custodian
+        nvarchar ActionType
+        nvarchar ExecutionMode
+        bit RequiresApprovalSoD
+        bit IsIrreversible
     }
     AUDIT_LOGS {
         bigint AuditLogId PK
-        uniqueidentifier EventId UK
+        uniqueidentifier EventId
         uniqueidentifier CaseId
         nvarchar EntityType
         nvarchar ActionType
@@ -333,7 +358,8 @@ erDiagram
     DASHBOARD_METRICS {
         uniqueidentifier DashboardMetricId PK
         char ReferenceMonth
-        nvarchar MetricCode
+        nvarchar MetricName
+        nvarchar DimensionKey
         decimal MetricValue
     }
 ```
